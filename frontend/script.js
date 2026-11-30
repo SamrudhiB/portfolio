@@ -1,57 +1,58 @@
-// Get form element
-const form = document.querySelector('form');
+// Backend URL: change here if the API moves
+const API_URL = 'https://portfolio-zyds.onrender.com/api/contact';
 
-// Listen for form submission
+const form = document.getElementById('contactForm');
+const button = document.getElementById('sendBtn');
+const status = document.getElementById('formStatus');
+
+function setStatus(text, kind) {
+    status.textContent = text;
+    status.className = kind || '';
+}
+
 form.addEventListener('submit', async (e) => {
-    // Prevent default form behavior (page reload)
     e.preventDefault();
 
+    const data = {
+        name: form.name.value.trim(),
+        email: form.email.value.trim(),
+        message: form.message.value.trim()
+    };
+
+    if (!data.name || !data.email || !data.message) {
+        setStatus('Fill in your name, email and message.', 'error');
+        return;
+    }
+
+    button.disabled = true;
+    button.textContent = 'Sending...';
+    setStatus('');
+
+    // The free-tier server sleeps when idle; tell the user if the first request is slow
+    const slowTimer = setTimeout(() => {
+        setStatus('The server is waking up. This can take up to a minute.', '');
+    }, 4000);
+
     try {
-        // Step 1: Get form data
-        const name = document.querySelector('input[type="text"]').value;
-        const email = document.querySelector('input[type="email"]').value;
-        const message = document.querySelector('textarea').value;
-
-        // Step 2: Validate on frontend (before sending to backend)
-        if (!name || !email || !message) {
-            alert('Please fill all fields');
-            return;
-        }
-
-        // Step 3: Create data object
-        const data = {
-            name: name,
-            email: email,
-            message: message
-        };
-
-        // Step 4: Send POST request to backend
-        const response = await fetch('https://portfolio-zyds.onrender.com/api/contact', {
+        const response = await fetch(API_URL, {
             method: 'POST',
-            headers: {
-                'Content-Type': 'application/json'  // Tell server we're sending JSON
-            },
-            body: JSON.stringify(data)  // Convert object to JSON string
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
         });
-
-        // Step 5: Parse response
         const result = await response.json();
 
-        // Step 6: Check if successful
         if (result.success) {
-            // Show success message
-            alert('✓ Message sent successfully!');
-            
-            // Clear form
+            setStatus('Message sent. Thanks, I will reply soon.', 'success');
             form.reset();
         } else {
-            // Show error message
-            alert('✗ Error: ' + result.message);
+            setStatus(result.message || 'Could not send the message. Try again.', 'error');
         }
-
     } catch (error) {
-        // Network error or other issue
-        console.error('Error:', error);
-        alert('✗ Error sending message: ' + error.message);
+        console.error('Contact form error:', error);
+        setStatus('Could not reach the server. Check your connection, or email me directly.', 'error');
+    } finally {
+        clearTimeout(slowTimer);
+        button.disabled = false;
+        button.textContent = 'Send message';
     }
 });

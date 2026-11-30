@@ -4,7 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
  
-  <title>Samrudhi Badakh | Portfolio</title>
+  <title>Samrudhi Badakh | Full Stack & ML Projects</title>
+  <meta name="description" content="Samrudhi Badakh, CSE student at COEP. Full-stack apps, federated learning research, and embedded C for a university satellite." />
+  <meta property="og:title" content="Samrudhi Badakh | Portfolio" />
+  <meta property="og:description" content="Full-stack apps, federated learning research, and embedded C for a university satellite." />
+  <meta property="og:type" content="website" />
  
   <!-- Optional Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,23 +48,23 @@
     <h1>Hi, I'm Samrudhi Badakh</h1>
  
     <h2>
-      Computer Science Engineering Student
+      Computer Science Student at COEP
     </h2>
  
     <div class="circle"></div>
-    <div class="photo"><img src="photo.png" alt="A description of the image">
+    <div class="photo"><img src="photo.png" alt="Portrait of Samrudhi Badakh">
 </div>
  
     <div class="home-text-row">
  
       <p class="left-text">
-        Passionate about software development, embedded systems,
-        low-level programming, and computer vision.
+        I build full-stack web apps and machine learning systems,
+        and write low-level C for a university satellite.
       </p>
  
       <p class="right-text">
-        Currently exploring C programming, Linux,
-        OpenCV, and modern web technologies.
+        Currently: federated learning research, Node.js backends,
+        and in-browser computer vision.
       </p>
  
     </div>
@@ -87,11 +91,11 @@
       <h2>About Me</h2>
  
       <p>
-       I'm a Computer Science Engineering student deeply interested in understanding how software works internally and how it interacts with hardware systems. My passion lies in the intersection of code, creativity, and practical problem-solving.
+       I'm a pre-final-year Computer Science student at COEP Technological University, Pune, with a minor in Quantitative Finance. I like understanding how software works all the way down, from REST APIs to registers on a microcontroller.
       </p>
  
       <p>
-       I enjoy building projects that combine creativity, problem-solving, and practical applications. Through hands-on learning and experimentation, I'm constantly exploring new technologies and pushing the boundaries of what I can create.
+       This summer I did a research internship on privacy-preserving machine learning. I'm also on the Communication Software team of the CSAT satellite club, where I implemented SD card storage for the satellite and manage the club's media.
       </p>
  
       <p>
@@ -99,16 +103,15 @@
       </p>
  
       <ul>
-        <li>Embedded Systems</li>
-        <li>Systems Programming</li>
+        <li>Full-Stack Web Development</li>
+        <li>Federated Learning & ML Security</li>
         <li>Computer Vision</li>
-        <li>Web Development</li>
-        <li>Linux & Vim</li>
+        <li>Embedded Systems</li>
+        <li>Quantitative Finance</li>
       </ul>
  
       <p>
-        I like learning by experimenting, building projects,
-        and exploring technologies beyond the classroom.
+        I'm looking for a Full Stack or AI winter internship.
       </p>
  
     </section>
@@ -127,6 +130,7 @@
           <li>C</li>
           <li>C++</li>
           <li>Python</li>
+          <li>Java</li>
           <li>JavaScript</li>
           <li>HTML & CSS</li>
           <li>SQL</li>
@@ -140,10 +144,11 @@
  
         <ul>
           <li>Git & GitHub</li>
+          <li>GitHub Actions</li>
+          <li>Docker</li>
           <li>Linux</li>
-          <li>Vim</li>
-          <li>VS Code</li>
           <li>PostgreSQL</li>
+          <li>SQLite</li>
         </ul>
  
       </div>
@@ -153,11 +158,12 @@
         <h3>Domains</h3>
  
         <ul>
-          <li>Web Development</li>
-          <li>Embedded Systems</li>
+          <li>Full-Stack Web Development</li>
+          <li>Federated Learning</li>
           <li>Computer Vision</li>
+          <li>Embedded Systems</li>
+          <li>REST API Design</li>
           <li>Data Structures & Algorithms</li>
-          <li>REST API design</li>
         </ul>
  
       </div>
@@ -167,8 +173,9 @@
         <h3>Libraries / Frameworks</h3>
  
         <ul>
+          <li>Flower (federated learning)</li>
+          <li>MediaPipe</li>
           <li>OpenCV</li>
-          <li>face_recognition</li>
           <li>React</li>
           <li>Three.js</li>
           <li>Node.js</li>
@@ -185,184 +192,173 @@
     <h2>Projects</h2>
     <section id="projects">
  
-      <!-- ===== PROJECT CARD 1 ===== -->
- 
+      <!-- ===== Ballast ===== -->
+
       <div class="project-card">
- 
-        <h3>SD Card Interface using HSMCI & SPI</h3>
- 
+
+        <h3>Ballast: Cash Flow & Project Planning</h3>
+
         <p>
-          Implemented SD card communication on SAM4S microcontroller
-          using both HSMCI and SPI peripherals.
+          Decision-support platform that builds recovery plans for
+          agencies when a client's milestone payment is late.
         </p>
- 
+
+        <p>
+          <strong>Technologies:</strong>
+          Node.js, Vite, PayPal API, Bryntum Gantt
+        </p>
+
+        <p>
+          PayPal webhooks, scheduling logic, Monte Carlo risk simulation
+          and interactive Gantt charts, with REST endpoints and automated tests.
+        </p>
+
+        <a href="https://paypalai.onrender.com" target="_blank" rel="noopener">
+          Live Demo
+        </a>
+
+        <a href="https://github.com/SamrudhiB/PayPalAI" target="_blank" rel="noopener">
+          GitHub
+        </a>
+
+      </div>
+
+      <!-- ===== Federated learning internship ===== -->
+
+      <div class="project-card">
+
+        <h3>Federated Learning for Heart Disease Prediction</h3>
+
+        <p>
+          Research internship project: hospitals train a shared model
+          without patient data ever leaving their site.
+        </p>
+
+        <p>
+          <strong>Technologies:</strong>
+          Python, Flower, Ray, Google Sheets API
+        </p>
+
+        <p>
+          Detects label-flip attacks from client confusion matrices
+          (EHD and RTD) and rolls back to a clean model. Automated
+          24 experiment runs and contributed to a paper revision.
+        </p>
+
+      </div>
+
+      <!-- ===== AirDraw ===== -->
+      <!-- TODO: add the AirDraw Live Demo and GitHub links below -->
+
+      <div class="project-card">
+
+        <h3>AirDraw: Gesture-Controlled Drawing</h3>
+
+        <p>
+          Draw in the air with your hand. Hand tracking runs entirely
+          in the browser, so camera data never leaves the device.
+        </p>
+
+        <p>
+          <strong>Technologies:</strong>
+          JavaScript, MediaPipe, Canvas API, GitHub Actions
+        </p>
+
+        <p>
+          Gesture classification with a One Euro filter to cut jitter,
+          undo/redo, PNG export and video recording. Deployed to
+          GitHub Pages by CI.
+        </p>
+
+      </div>
+
+      <!-- ===== SD card ===== -->
+
+      <div class="project-card">
+
+        <h3>SD Card Interface using HSMCI & SPI</h3>
+
+        <p>
+          SD card communication on a SAM4S microcontroller
+          using both the HSMCI and SPI peripherals.
+        </p>
+
         <p>
           <strong>Technologies:</strong>
           Embedded C, SAM4S, ARM Cortex-M4
         </p>
- 
+
         <p>
-          Low-level hardware interfacing for onboard data storage
-          in a university satellite project.
+          Register-level C for onboard data storage in the university
+          satellite, debugged with UART and a logic analyzer.
         </p>
- 
-        <a href="https://gitlab.com/samrudhibadakh/sdcard-interface-spi">
-          GitHub
+
+        <a href="https://gitlab.com/samrudhibadakh/sdcard-interface-spi" target="_blank" rel="noopener">
+          GitLab
         </a>
- 
-      </div>
- 
-     
- 
-      <!-- ===== PROJECT CARD 3 ===== -->
- 
-      <div class="project-card">
- 
-        <h3>Portfolio Website</h3>
- 
-        <p>
-          Full-stack personal portfolio website
-          with project showcase and contact form.
-        </p>
- 
-        <p>
-          <strong>Technologies:</strong>
-          Node.js, Express.js, PostgreSQL, HTML, CSS, JavaScript
-        </p>
- 
-        <p>
-          Designed, built, and deployed a responsive
-          full-stack web application on Netlify.
-        </p>
- 
-        <a href="https://samrudhibadakh.netlify.app" target="_blank">
-          Live Demo
-        </a>
- 
-        <a href="https://github.com/SamrudhiB/portfolio">
-          GitHub
-        </a>
- 
-      </div>
- 
-      <!-- ===== PROJECT CARD 4 ===== -->
- 
-      <div class="project-card">
- 
-        <h3>Three.js CSAT Website</h3>
- 
-        <p>
-          Interactive 3D website for the university
-          satellite club built with Three.js.
-        </p>
- 
-        <p>
-          <strong>Technologies:</strong>
-          Three.js, JavaScript, HTML, CSS
-        </p>
- 
-        <p>
-          Implemented custom 3D scene management,
-          camera controls, and animations.
-        </p>
- 
-        <a href="https://csat-web.web.app/">
-          Live Demo
-        </a>
- 
-        <a href="https://gitlab.com/riya.kulkarni.2803/csat-web/-/commits/samrudhi">
-          GitHub
-        </a>
- 
+
       </div>
 
-       <!-- ===== PROJECT CARD 2 ===== -->
- 
+      <!-- ===== CSAT 3D ===== -->
+
       <div class="project-card">
- 
-        <h3>Face Detection & Recognition System</h3>
- 
+
+        <h3>CSAT Interactive 3D Website</h3>
+
         <p>
-          Real-time face detection and recognition pipeline
-          using OpenCV and dlib-based deep metric learning.
+          Interactive 3D website for the university
+          satellite club.
         </p>
- 
+
         <p>
           <strong>Technologies:</strong>
-          Python, OpenCV, face_recognition
+          Three.js, WebGL, JavaScript
         </p>
- 
+
         <p>
-          Implemented face encoding and identity matching
-          against a known-faces database.
+          Custom 3D scene management, camera controls, and animations.
         </p>
- 
-        <a href="#">
-          GitHub
-        </a>
- 
-      </div>
- 
-      <!-- ===== PROJECT CARD 5 ===== -->
- 
-      <div class="project-card">
- 
-        <h3>Todo REST API</h3>
- 
-        <p>
-          RESTful task management API with full CRUD operations
-          and auto-generated Swagger documentation.
-        </p>
- 
-        <p>
-          <strong>Technologies:</strong>
-          Python, FastAPI, Pydantic
-        </p>
- 
-        <p>
-          Hands-on experience with REST design,
-          HTTP methods, and Python async patterns.
-        </p>
- 
-        <a href="https://github.com/SamrudhiB/todo-api">
-          GitHub
-        </a>
- 
-      </div>
- 
-      <!-- ===== PROJECT CARD 6 ===== -->
- 
-      <div class="project-card">
- 
-        <h3>Cardfolio - Digital Card Generator</h3>
- 
-        <p>
-          A multi-page website that allows users
-          to create digital cards using templates.
-        </p>
- 
-        <p>
-          <strong>Technologies:</strong>
-          HTML, CSS, JavaScript
-        </p>
- 
-        <p>
-          Learned responsive design, UI structuring,
-          and multi-page website development.
-        </p>
- 
-        <a href="#">
+
+        <a href="https://csat-web.web.app/" target="_blank" rel="noopener">
           Live Demo
         </a>
- 
-        <a href="#">
+
+        <a href="https://gitlab.com/riya.kulkarni.2803/csat-web/-/commits/samrudhi" target="_blank" rel="noopener">
+          GitLab
+        </a>
+
+      </div>
+
+      <!-- ===== Portfolio ===== -->
+
+      <div class="project-card">
+
+        <h3>This Portfolio</h3>
+
+        <p>
+          Full-stack personal site with a contact form that saves
+          messages to a database.
+        </p>
+
+        <p>
+          <strong>Technologies:</strong>
+          Node.js, Express, PostgreSQL, HTML, CSS, JavaScript
+        </p>
+
+        <p>
+          Frontend on Netlify, REST backend and PostgreSQL on Render.
+        </p>
+
+        <a href="https://samrudhibadakh.netlify.app" target="_blank" rel="noopener">
+          Live Demo
+        </a>
+
+        <a href="https://github.com/SamrudhiB/portfolio" target="_blank" rel="noopener">
           GitHub
         </a>
- 
+
       </div>
- 
- 
- 
+
     </section>
  
     <!-- ================= RESUME SECTION ================= -->
@@ -380,8 +376,7 @@
       </p>
  
       <p>
-        Interested in software engineering,
-        embedded systems, and computer vision.
+        Minor in Quantitative Finance. ML research intern, May to July 2026.
       </p>
  
      <a href="./resume.pdf" download target="_self">
@@ -402,17 +397,17 @@
  
       <p>
         <strong>Email:</strong>
-        <a href="samrudhibadakh@gmail.com">samrudhibadakh@gmail.com</a>
+        <a href="mailto:samrudhibadakh@gmail.com">samrudhibadakh@gmail.com</a>
       </p>
  
       <p>
         <strong>GitHub:</strong>
-        <a href="https://github.com/SamrudhiB">github.com/SamrudhiB</a>
+        <a href="https://github.com/SamrudhiB" target="_blank" rel="noopener">github.com/SamrudhiB</a>
       </p>
  
       <p>
         <strong>LinkedIn:</strong>
-        <a href="linkedin.com/in/samrudhi-badakh-864358343">linkedin.com/in/samrudhi-badakh-864358343</a>
+        <a href="https://linkedin.com/in/samrudhi-badakh-864358343" target="_blank" rel="noopener">linkedin.com/in/samrudhi-badakh-864358343</a>
       </p>
  
       <!-- Add id and name attributes to form elements -->
@@ -422,7 +417,7 @@
         type="text"
         id="name"
         name="name"
-        placeholder="Your Name"
+        placeholder="Your Name" aria-label="Your name" autocomplete="name"
         required
     >
  
@@ -430,27 +425,30 @@
         type="email"
         id="email"
         name="email"
-        placeholder="Your Email"
+        placeholder="Your Email" aria-label="Your email" autocomplete="email"
         required
     >
  
     <textarea
         id="message"
         name="message"
-        placeholder="Your Message"
+        placeholder="Your Message" aria-label="Your message" minlength="5"
         required
     ></textarea>
  
-    <button type="submit">
-        Send
+    <button type="submit" id="sendBtn">
+        Send message
     </button>
+
+    <p id="formStatus" role="status" aria-live="polite"></p>
 </form>
  
-<!-- Add this at the end of body tag (before closing body) -->
-<script src="script.js"></script>
+
     </section>
  
   </main>
+
+  <script src="script.js"></script>
  
 </body>
 </html>
